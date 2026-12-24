@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.23f1
-CRC: 3879006396
+CRC: 82038067
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: f3b904b0bb8e2054743c5079395afa92
+    Hash: fd4d14c32a8b48878d96d4a576fdee34
   TypeTreeHash:
     serializedVersion: 2
     Hash: b436b617ba98cd2b68a6b6138bb5267a
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 5b68df0d3a2f1f03908b20119b488cce
+    Hash: 2808dca69a4015445209f3923dce1924
 HashAppended: 0
 ClassTypes:
 - Class: 1

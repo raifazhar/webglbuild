@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.23f1
-CRC: 33891412
+CRC: 3362867190
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: 8779dbad639466b7936d7142186e7f25
+    Hash: 85700e1af486620b6f369c66128d5c53
   TypeTreeHash:
     serializedVersion: 2
     Hash: adf1c0e8426907dc42c2fb860d842525
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 5c040c049a905a5bd993f866b531ea90
+    Hash: 4e58b8401b5bfec89c3218ec99ccb1c7
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -163,4 +163,4 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Scenes/Gameplay_PlanetsCutting.unity
 Dependencies:
-- D:/AzeemSubhani/UnityProject/ASMR_WebGL/AssetBundles/WebGL/newbundle
+- D:/GithubProjects/ASMR-WebGL/AssetBundles/WebGL/newbundle

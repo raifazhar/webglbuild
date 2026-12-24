@@ -1,16 +1,16 @@
 ManifestFileVersion: 0
 UnityVersion: 6000.3.23f1
-CRC: 2493134593
+CRC: 3473493223
 Hashes:
   AssetFileHash:
     serializedVersion: 2
-    Hash: e629b64972e1276b5288c5eee880d087
+    Hash: 642072ad95df005ae4430db48f51065d
   TypeTreeHash:
     serializedVersion: 2
     Hash: 67e0711cd5659621ab9c74690bc9c665
   IncrementalBuildHash:
     serializedVersion: 2
-    Hash: 47d73684063cbd02c6acac5a097c0805
+    Hash: 24495a4933f626ef3641e2b011953c96
 HashAppended: 0
 ClassTypes:
 - Class: 1
@@ -153,4 +153,4 @@ SerializeReferenceClassIdentifiers: []
 Assets:
 - Assets/Scenes/Gameplay_FruitCut.unity
 Dependencies:
-- D:/AzeemSubhani/UnityProject/ASMR_WebGL/AssetBundles/WebGL/newbundle
+- D:/GithubProjects/ASMR-WebGL/AssetBundles/WebGL/newbundle
